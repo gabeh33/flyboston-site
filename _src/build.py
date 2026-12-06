@@ -25,6 +25,7 @@ SRC = ROOT / "_src"
 SITE = "https://flybostondrones.com"
 PHONE = "(857) 245-5718"
 PHONE_TEL = "+18572455718"
+EMAIL = "contact@flybostondrones.com"
 FORM_KEY = "1ebe8062-fb91-440e-bb55-5a2da17f30f4"  # Web3Forms public access key (safe to publish)
 SIZES = json.loads((SRC / "image_sizes.json").read_text())
 
@@ -118,7 +119,7 @@ def expand(body):
     body = re.sub(r"\[\[gallery-tall (.+?)\]\]", lambda m: gallery(m[1], tall=True), body, flags=re.S)
     body = re.sub(r"\[\[gallery (.+?)\]\]", lambda m: gallery(m[1]), body, flags=re.S)
     body = body.replace("[[quote-form]]", QUOTE_FORM).replace("[[cta]]", CTA)
-    body = body.replace("{PHONE}", PHONE).replace("{PHONE_TEL}", PHONE_TEL)
+    body = body.replace("{PHONE}", PHONE).replace("{PHONE_TEL}", PHONE_TEL).replace("{EMAIL}", EMAIL)
     return body
 
 
@@ -192,6 +193,7 @@ def page(meta, body, path):
       <li><a href="/portfolio/">Portfolio</a></li></ul></div>
     <div><h4>Contact</h4><ul>
       <li><a href="tel:{PHONE_TEL}">{PHONE}</a></li>
+      <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
       <li><a href="/contact/">Request a quote</a></li>
       <li>Boston, Cambridge, Somerville and Greater Boston</li></ul></div>
   </div>
