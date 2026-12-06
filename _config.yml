@@ -1,0 +1,2 @@
+# GitHub Pages: the site is prebuilt by _src/build.py, so skip publishing these
+exclude: [README.md, serve.command, _src]

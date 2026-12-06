@@ -1,0 +1,66 @@
+{
+"boston-skyline-day": [
+2400,
+1588
+],
+"boston-skyline-cambridge": [
+2400,
+1300
+],
+"boston-skyline-night": [
+2400,
+1600
+],
+"back-bay-night-moon": [
+1600,
+2400
+],
+"somerville-to-boston-vertical": [
+1600,
+2400
+],
+"apartment-tower-aerial": [
+2074,
+2400
+],
+"riverside-apartments-aerial": [
+2400,
+1691
+],
+"construction-site-progress": [
+2400,
+1791
+],
+"development-site-boston": [
+2400,
+1635
+],
+"rooftop-solar-inspection": [
+2400,
+1731
+],
+"commercial-solar-array": [
+2400,
+653
+],
+"church-rooftops-aerial": [
+2400,
+1430
+],
+"cambridge-office-buildings": [
+2400,
+1799
+],
+"neighborhood-aerial-boston": [
+1922,
+2400
+],
+"boston-skyline-afternoon": [
+2400,
+1799
+],
+"boston-wide-panorama": [
+2400,
+1175
+]
+}
